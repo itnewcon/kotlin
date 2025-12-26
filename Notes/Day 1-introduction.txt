@@ -1,0 +1,141 @@
+Learning Goal
+    What Android is
+    Know how Android apps work
+    Install and explore Android studio
+    Understand basic project structure
+    Gradle high level
+
+What is Android ?
+    Open-source mobile OS
+    used in smartphones
+    developed by Google
+
+    Can you name some Android devices daily?
+        Samsung, OnePlus, RedMe
+
+Why Android Development ?
+    Android powers 70% of mobile devices worldwide
+        Huge user base
+        Open-source
+        Kotlin is modern, safe and concise
+        Jetpack compose simplifies UI
+
+What apps do you use most on your phone?
+    WhatsApp
+
+    Basic Workflow:
+        User taps app icon
+        Android OS starts the app
+        Main screen opens
+        User interacts
+        App responds
+
+What happens when you rotate your phone while using an app ?
+    Activity may restart
+    UI reloads
+    Data can be lost if not handled properly
+        This is why architecture and state management matter
+
+Android App Architecture
+    UI layer
+    Logic layer
+    Data layer
+
+    We will alter use MVVM
+
+    User
+
+    UI (Screen)
+
+    Logic (ViewModel)
+
+    Data (API/Database)        
+
+
+    Should UI directly talk to database ?
+        NO
+        UI talks to logic
+        Logic talks to data
+
+Android Studio
+    Android Studio is like a factory where android apps are built
+        official IDE by Google
+        Used to write, test and debug apps
+
+    Installation
+        Download Android Studio
+        Install
+        Setup SDK
+        Emulator setup
+
+    Why do we need an Emulator ?
+        To run apps without real phone
+        To test different devices and Android version
+
+Creating your first project
+        Open Android Studio
+        New Project
+            Empty Activity
+                Kotlin
+                Min: SDK21+
+            Finish
+
+        What language are we using and why ?
+            Kotlin
+            safer than java
+            less boilerplate
+            officially recommended by Google
+
+Project structure
+
+    MainActivity.kt ?       App entry point
+    AndroidManifest.xml ?   App rules
+    build.gradle ?          Dependencies
+    res ?                   Resources (UI, images)
+
+Can an app exist without Manifest?
+    No
+    AppName
+    Entity screen
+    Permissions
+
+Gradle ?
+    Gradle is the apps manager
+
+    Downloads libraries
+    Builds APK
+    Manages dependencies
+
+    Do we write Gradle every day ?
+        Not
+
+Run the App ?
+    Click Run
+    Choose emulator
+    Wait for build
+    App launches
+
+What do you see on screen ?
+    "Hello Android"
+
+    This confirms environment setup is correct
+        
+
+Questions 
+    Question	            Answer
+    What is Android?	    Mobile OS
+    Official language?	    Kotlin
+    Modern UI toolkit?	    Jetpack Compose
+    What builds the app?	Gradle
+    Where do we write code?	MainActivity.kt
+
+Create your own Android project & modify text
+    Change the default text to:
+        "Hi, I'm learning Android with Jetpack Compose!"
+
+    Run app and submit screenshot
+
+
+
+
+

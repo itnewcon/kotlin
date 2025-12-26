@@ -1,0 +1,55 @@
+UI user interaction
+Jetpack fundamentals
+Data storage
+Networking
+App Architecture
+Testing and Debugging
+Publishing
+
+MVVM
+Room Database
+Retrofit + Coroutines
+Jetpack Compose
+DI
+WorkManager
+Firebase Integration
+Offline App
+Modularization
+Performance Optimization
+
+Simple Notes App
+ - Add a note
+ - View notes in a list
+ - Click a note to see details
+
+ Kotlin + Jetpack + ViewModel + Navigation Compose
+ Language: Kotlin
+ SDK:
+
+ Project Structure
+ App
+    Java
+      com.company.simplnotes
+        MainActivity.kt  -> Android runs
+        NoteDetailsScren.kt
+
+
+@Compasable
+fun NoteDetailsScren(
+  noteId: Int,
+  viewModel: NotesViewModel
+){
+    val note = viewModel.getNoteById(noteId)
+    Column()
+    {
+        if(note!=null)
+        {
+          Text(
+            text = note.title,
+            
+          )
+        }
+    }
+
+}        
+
